@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: auth-srv
+spec:
+  selector:
+    app: auth-srv  # Make sure this matches your auth-srv pod's labels
+  ports:
+    - protocol: TCP
+      port: 3000
+      targetPort: 3000
